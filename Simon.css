@@ -1,0 +1,30 @@
+#heading {
+  display: flex;
+  justify-content: center;
+}
+#heading-3 {
+  display: flex;
+  justify-content: center;
+}
+.bro {
+  height: 200px;
+  width: 200px;
+  border: 10px solid black;
+  border-radius: 20%;
+}
+#inner {
+  width: 450px;
+  height: 450px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-content: space-evenly;
+}
+#outer {
+  display: flex;
+  justify-content: center;
+}
+.Flash {
+  background-color: white;
+}
